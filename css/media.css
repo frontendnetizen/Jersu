@@ -1,0 +1,178 @@
+/*==========  Desktop First Method  ==========*/
+
+/* Large Devices, Wide Screens */
+@media only screen and (max-width : 1200px) {
+.container {
+    padding: 0 20px;
+}
+.header__links {
+    gap: 22px;
+}
+.subscription {
+    padding: 200px 0;
+}
+.hero-slider__arrow {
+    width: 150px;
+}
+.header__menu {
+    width: 368px;
+}
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width : 992px) {
+.hidden-mobile {
+    display: none !important;
+}
+.logo img {
+    width: 96px;
+}
+.header {
+    padding: 14px 0;
+}
+.header__center {
+    padding-top: 18px;
+}
+.header__links a {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+}
+.container {
+    padding: 0 14px;
+}
+.hero-slider__arrow {
+    display: none;
+}
+.hero-slider__title {
+    font-size: 28px;
+}
+.hero-slider__bottom {
+    gap: 28px;
+    bottom: 18px;
+}
+.hero-slider__counter {
+    font-size: 11px;
+    bottom: 14px;
+    right: 14px;
+}
+body {
+    font-size: 14px;
+}
+.subscription {
+    padding: 100px 0;
+}
+.subscription__title {
+    font-size: 22px;
+}
+.subscription__descr {
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+.subscription__form {
+    max-width: 332px;
+}
+.item-form input, .item-form textarea {
+    font-size: 15px;
+}
+.btn {
+    font-size: 15px;
+}
+.agree-form {
+    font-size: 11px;
+}
+.footer {
+    padding: 0;
+    font-size: 13px;
+    padding-bottom: 14px;
+}
+.footer__wrapper {
+    display: block;
+}
+.footer__links {
+    gap: 12px;
+    margin-bottom: 12px;
+}
+.footer__info {
+    padding-top: 12px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.copyright {
+    font-size: 15px;
+}
+.header__menu {
+    width: 332px;
+    padding-top: 56px;
+}
+.header__links--left {
+    position: initial;
+    z-index: initial;
+}
+.link-catalog {
+    position: relative;
+    z-index: 210;
+}
+.header__menu-bottom, .menu {
+    padding: 20px;
+}
+.menu__list {
+    gap: 20px;
+}
+.header__menu-link, .menu__list a {
+    font-size: 20px;
+}
+.header__menu-mobile {
+    padding: 20px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+.header__menu-mobile a {
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    color: #fff;
+    gap: 4px;
+    width: 100%;
+}
+.link-catalog svg {
+    display: block;
+}
+.link-catalog .link-catalog__close {
+    display: none;
+}
+.link-catalog.active .link-catalog__close {
+    display: block;
+}
+.link-catalog.active .link-catalog__burger {
+    display: none;
+}
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width : 768px) {
+
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width : 480px) {
+
+}
+
+/*==========  Mobile First Method  ==========*/
+
+
+
+/* Medium Devices, Desktops */
+@media only screen and (min-width : 992px) {
+    .header__menu-mobile {
+        display: none;
+    }
+}
