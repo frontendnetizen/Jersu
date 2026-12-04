@@ -246,7 +246,7 @@
         display: block;
     }
     .product-gallery__main {
-        height: calc(100dvh - 146px);
+        height: calc(100svh - 146px);
         aspect-ratio: initial;
     }
     .product-gallery__thumbs .swiper-slide {
@@ -344,6 +344,9 @@
     }
     .card__hidden-mobile.active {
         display: block;
+    }
+    .hero-slider {
+        height: 100svh;
     }
 }
 
