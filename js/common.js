@@ -220,6 +220,7 @@ document.querySelectorAll('.product-gallery').forEach((gallery) => {
             speed: 500,
             ...(isMobile ? {
     direction: 'vertical',
+touchReleaseOnEdges: true,
     slidesPerView: 2,
 } : {}),
             thumbs: { swiper: thumbsSwiper },
