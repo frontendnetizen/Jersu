@@ -16,51 +16,54 @@ $(document).ready(function() {
 
 });
 
-const heroSlider = new Swiper('.hero-slider__swiper', {
-    slidesPerView: 1,
-    speed: 800,
-    effect: 'fade',
-    fadeEffect: {
-        crossFade: true
-    },
-    rewind: true,
-    pagination: {
-        el: '.hero-slider__pagination',
-        clickable: true
-    },
-    on: {
-        init: function () {
-            updateHeroSlider(this);
+const heroSliderElement = document.querySelector('.hero-slider__swiper');
+
+if (heroSliderElement) {
+
+    const heroSlider = new Swiper(heroSliderElement, {
+        slidesPerView: 1,
+        speed: 800,
+        effect: 'fade',
+        fadeEffect: {
+            crossFade: true
         },
-        slideChange: function () {
-            updateHeroSlider(this);
+        rewind: true,
+        pagination: {
+            el: '.hero-slider__pagination',
+            clickable: true
+        },
+        on: {
+            init: function () {
+                updateHeroSlider(this);
+            },
+            slideChange: function () {
+                updateHeroSlider(this);
+            }
         }
+    });
+
+    function updateHeroSlider(swiper) {
+        const activeSlide = swiper.slides[swiper.activeIndex];
+
+        document.querySelector('.hero-slider__title').textContent =
+            activeSlide.dataset.title;
+
+        document.querySelector('.hero-slider__current').textContent =
+            swiper.realIndex + 1;
+
+        document.querySelector('.hero-slider__total').textContent =
+            swiper.slides.length;
     }
-});
 
-function updateHeroSlider(swiper) {
-    const activeSlide = swiper.slides[swiper.activeIndex];
-    const title = activeSlide.dataset.title;
+    document.querySelector('.hero-slider__arrow--prev')
+        ?.addEventListener('click', () => heroSlider.slidePrev());
 
-    document.querySelector('.hero-slider__title').textContent = title;
+    document.querySelector('.hero-slider__arrow--next')
+        ?.addEventListener('click', () => heroSlider.slideNext());
 
-    document.querySelector('.hero-slider__current').textContent =
-        swiper.realIndex + 1;
+    document.querySelector('.hero-slider__small-arrow--prev')
+        ?.addEventListener('click', () => heroSlider.slidePrev());
 
-    document.querySelector('.hero-slider__total').textContent =
-        swiper.slides.length;
+    document.querySelector('.hero-slider__small-arrow--next')
+        ?.addEventListener('click', () => heroSlider.slideNext());
 }
-
-// Большие стрелки
-document.querySelector('.hero-slider__arrow--prev')
-    .addEventListener('click', () => heroSlider.slidePrev());
-
-document.querySelector('.hero-slider__arrow--next')
-    .addEventListener('click', () => heroSlider.slideNext());
-
-// Маленькие стрелки возле названия
-document.querySelector('.hero-slider__small-arrow--prev')
-    .addEventListener('click', () => heroSlider.slidePrev());
-
-document.querySelector('.hero-slider__small-arrow--next')
-    .addEventListener('click', () => heroSlider.slideNext());
