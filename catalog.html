@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+	<meta charset="utf-8" />
+	<title>Заголовок</title>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+	<meta name="format-detection" content="telephone=no" />
+	<link rel="shortcut icon" href="favicon.png" />
+	<link rel="stylesheet" href="libs/swiper/swiper-bundle.min.css" />
+	<link rel="stylesheet" href="css/fonts.css" />
+	<link rel="stylesheet" href="css/main.css?ver=1.2" />
+	<link rel="stylesheet" href="css/media.css?ver=1.2" />
+</head>
+<body>
+
+	<div class="wrapper wrapper--page">
+
+		<header class="header">
+			<div class="container">
+				<div class="header__wrapper">
+					<div class="header__links header__links--left">
+						<div class="link-catalog">
+							<svg class="link-catalog__burger" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14 6L2 6M14 10L2 10" stroke-linecap="round" stroke-linejoin="round" stroke="white" /></svg>
+							<svg class="link-catalog__close" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11.2999 4.7002L4.7002 11.2999M4.7002 4.7002L11.2999 11.2999" stroke-linecap="round" stroke-linejoin="round" stroke="white" /></svg>
+							<span class="hidden-mobile">Каталог</span>
+						</div>
+						<a href="#" class="header__link hidden-mobile">Ателье</a>
+						<a href="#" class="header__link hidden-mobile">О нас</a>
+						<a href="#" class="link-search">
+							<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11.1046 11.1046L13.9999 13.9999M12.6667 7.33333C12.6667 10.2789 10.2789 12.6667 7.33333 12.6667C4.38781 12.6667 2 10.2789 2 7.33333C2 4.38781 4.38781 2 7.33333 2C10.2789 2 12.6667 4.38781 12.6667 7.33333Z" stroke-linecap="round" stroke-linejoin="round" stroke="white" /></svg>
+							<span class="hidden-mobile">Поиск</span>
+						</a>
+					</div>
+					<div class="header__center">
+						<a href="#" class="logo">
+							<img src="img/logo.svg" alt="jersu">
+						</a>
+					</div>
+					<div class="header__links header__links--right">
+						<a href="#" class="header__link hidden-mobile">Контакты</a>
+						<a href="#" class="header__link hidden-mobile">
+							<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 9.33333C9.10457 9.33333 10 8.4379 10 7.33333C10 6.22876 9.10457 5.33333 8 5.33333C6.89543 5.33333 6 6.22876 6 7.33333C6 8.4379 6.89543 9.33333 8 9.33333ZM8 9.33333C7.38066 9.33333 7.07099 9.33333 6.81189 9.37437C5.38558 9.60028 4.26694 10.7189 4.04104 12.1452C4.02528 12.2447 4.01557 12.3517 4.00959 12.4808C5.06995 13.4258 6.46792 14 8 14M8 9.33333C8.61934 9.33333 8.92901 9.33333 9.18812 9.37437C10.6144 9.60028 11.7331 10.7189 11.959 12.1452C11.9747 12.2447 11.9844 12.3517 11.9904 12.4808C10.93 13.4258 9.53209 14 8 14M8 14C11.3137 14 14 11.3137 14 8C14 4.68629 11.3137 2 8 2C4.68629 2 2 4.68629 2 8C2 11.3137 4.68629 14 8 14Z" stroke-linecap="round" stroke-linejoin="round" stroke="white" /></svg>
+							Профиль
+						</a>
+						<a href="#" class="header__link"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33325 5.74751C1.33325 3.67599 2.99325 2 5.03992 2C6.25325 2 7.32658 2.58995 7.99992 3.50168C8.67325 2.58995 9.75325 2 10.9599 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7607 12.3422 8.92833 13.4699C8.64883 13.642 8.50908 13.728 8.29177 13.7767C8.12967 13.8131 7.87017 13.8131 7.70807 13.7767C7.49075 13.728 7.35101 13.642 7.07151 13.4699C5.23909 12.3422 1.33325 9.49849 1.33325 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="white" /></svg></a>
+						<a href="#" class="header__link"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10.6667 6.00016V4.00016C10.6667 2.5274 9.47283 1.3335 8.00007 1.3335C6.52731 1.3335 5.3334 2.5274 5.3334 4.00016V6.00016M8.62523 14.6668H7.37491C5.708 14.6668 4.87455 14.6668 4.20787 14.3579C3.62048 14.0857 3.12507 13.6484 2.78213 13.0993C2.39289 12.4761 2.28951 11.649 2.08276 9.99501C1.82378 7.92321 1.69429 6.88731 2.019 6.08413C2.30412 5.37889 2.82188 4.79237 3.48632 4.42198C4.24301 4.00016 5.28698 4.00016 7.37491 4.00016H8.62523C10.7132 4.00016 11.7571 4.00016 12.5138 4.42198C13.1783 4.79237 13.696 5.37889 13.9811 6.08413C14.3058 6.88731 14.1764 7.92321 13.9174 9.99501C13.7106 11.649 13.6072 12.4761 13.218 13.0993C12.8751 13.6484 12.3797 14.0857 11.7923 14.3579C11.1256 14.6668 10.2921 14.6668 8.62523 14.6668Z" stroke-linecap="round" stroke-linejoin="round" stroke="white" /></svg></a>
+					</div>
+				</div>
+			</div>
+			<div class="header__menu">
+				<div class="header__menu-mobile">
+					<a href="#" class="link-search">
+						<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11.1046 11.1046L13.9999 13.9999M12.6667 7.33333C12.6667 10.2789 10.2789 12.6667 7.33333 12.6667C4.38781 12.6667 2 10.2789 2 7.33333C2 4.38781 4.38781 2 7.33333 2C10.2789 2 12.6667 4.38781 12.6667 7.33333Z" stroke-linecap="round" stroke-linejoin="round" stroke="white" /></svg>
+						<span>Поиск</span>
+					</a>
+					<a href="#" class="header__link">
+						<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 9.33333C9.10457 9.33333 10 8.4379 10 7.33333C10 6.22876 9.10457 5.33333 8 5.33333C6.89543 5.33333 6 6.22876 6 7.33333C6 8.4379 6.89543 9.33333 8 9.33333ZM8 9.33333C7.38066 9.33333 7.07099 9.33333 6.81189 9.37437C5.38558 9.60028 4.26694 10.7189 4.04104 12.1452C4.02528 12.2447 4.01557 12.3517 4.00959 12.4808C5.06995 13.4258 6.46792 14 8 14M8 9.33333C8.61934 9.33333 8.92901 9.33333 9.18812 9.37437C10.6144 9.60028 11.7331 10.7189 11.959 12.1452C11.9747 12.2447 11.9844 12.3517 11.9904 12.4808C10.93 13.4258 9.53209 14 8 14M8 14C11.3137 14 14 11.3137 14 8C14 4.68629 11.3137 2 8 2C4.68629 2 2 4.68629 2 8C2 11.3137 4.68629 14 8 14Z" stroke-linecap="round" stroke-linejoin="round" stroke="white" /></svg>
+						Профиль
+					</a>
+					<a href="#" class="header__link">Ателье</a>
+					<a href="#" class="header__link">Контакты</a>
+					<a href="#" class="header__link">О нас</a>
+				</div>
+				<nav class="menu">
+					<ul class="menu__list">
+						<li><a href="#">Кольца</a></li>
+						<li><a href="#">Cерьги</a></li>
+						<li><a href="#">Браслеты</a></li>
+						<li><a href="#">Колье</a></li>
+					</ul>
+				</nav>
+				<div class="header__menu-bottom">
+					<a href="#" class="header__menu-link">Подобрать камень</a>
+				</div>
+			</div>
+			<div class="header__overlay"></div>
+		</header>
+
+		<section class="catalog">
+			<div class="container">
+				<h1 class="title-page">Колье</h1>
+				<div class="catalog__head">
+					<div class="view-catalog">
+						<div class="view-catalog__title">Просмотр</div>
+						<button class="view-catalog__btn"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 8L14 8M8 14L8 2M8.66667 14H7.33333C5.46649 14 4.53307 14 3.82003 13.6367C3.19283 13.3171 2.68289 12.8072 2.36331 12.18C2 11.4669 2 10.5335 2 8.66667L2 7.33333C2 5.46649 2 4.53307 2.36331 3.82003C2.68289 3.19282 3.19283 2.68289 3.82003 2.36331C4.53307 2 5.46649 2 7.33333 2L8.66667 2C10.5335 2 11.4669 2 12.18 2.36331C12.8072 2.68289 13.3171 3.19282 13.6367 3.82003C14 4.53307 14 5.46649 14 7.33333V8.66667C14 10.5335 14 11.4669 13.6367 12.18C13.3171 12.8072 12.8072 13.3171 12.18 13.6367C11.4669 14 10.5335 14 8.66667 14Z" stroke-linecap="round" stroke-linejoin="round" stroke="#14090A"/></svg></button>
+						<button class="view-catalog__btn active"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2 6L14 6M2 10L14 10M6 14L6 2M10 14L10 2M8.66667 14H7.33333C5.46649 14 4.53307 14 3.82003 13.6367C3.19283 13.3171 2.68289 12.8072 2.36331 12.18C2 11.4669 2 10.5335 2 8.66667L2 7.33333C2 5.46649 2 4.53307 2.36331 3.82003C2.68289 3.19282 3.19283 2.68289 3.82003 2.36331C4.53307 2 5.46649 2 7.33333 2L8.66667 2C10.5335 2 11.4669 2 12.18 2.36331C12.8072 2.68289 13.3171 3.19282 13.6367 3.82003C14 4.53307 14 5.46649 14 7.33333V8.66667C14 10.5335 14 11.4669 13.6367 12.18C13.3171 12.8072 12.8072 13.3171 12.18 13.6367C11.4669 14 10.5335 14 8.66667 14Z" stroke-linecap="round" stroke-linejoin="round" stroke="#14090A" /></svg></button>
+					</div>
+					<button class="sorting-btn">
+						<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4.66666 2.6665V13.3332M6.66666 11.3332L4.66666 13.3332L2.66666 11.3332M11.3333 2.6665L11.3333 13.3332M13.3333 4.6665L11.3333 2.6665L9.33332 4.6665" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg>
+						По цене
+					</button>
+				</div>
+				<div class="catalog__grid">
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="item-catalog__badge">Новая коллекция</div>
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog1.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="item-catalog__badge">Новая коллекция</div>
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog4.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog2.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="item-catalog__badge">Новая коллекция</div>
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog3.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog1.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="item-catalog__badge">Новая коллекция</div>
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog2.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+					<a href="#" class="item-category">
+						<span class="item-category__image">
+							<img src="img/category1.webp" alt="alt">
+						</span>
+						<span class="item-category__title">
+							Cерьги
+							<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.33334 14.1663C8.33334 11.6663 12.5 9.99967 12.5 9.99967C12.5 9.99967 8.33334 8.33301 8.33334 5.83301" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke="#14090A" /></svg>
+						</span>
+					</a>
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="item-catalog__badge">Новая коллекция</div>
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog3.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog4.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="item-catalog__badge">Новая коллекция</div>
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog2.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="item-catalog__badge">Новая коллекция</div>
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog3.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog1.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+					<div class="item-catalog">
+						<div class="item-catalog__head">
+							<div class="btn-like"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.33331 5.74751C1.33331 3.67599 2.99331 2 5.03998 2C6.25331 2 7.32665 2.58995 7.99998 3.50168C8.67331 2.58995 9.75331 2 10.96 2C13.0066 2 14.6666 3.67599 14.6666 5.74751C14.6666 9.49849 10.7608 12.3422 8.92839 13.4699C8.64889 13.642 8.50914 13.728 8.29183 13.7767C8.12973 13.8131 7.87023 13.8131 7.70813 13.7767C7.49081 13.728 7.35107 13.642 7.07157 13.4699C5.23915 12.3422 1.33331 9.49849 1.33331 5.74751Z" stroke-linecap="round" stroke-linejoin="round" stroke="#5C5657" /></svg></div>
+						</div>
+						<div class="item-catalog__top">
+							<a href="#" class="item-catalog__image">
+								<img src="img/catalog4.webp" alt="alt">
+							</a>
+							<a href="#" class="slider-card">
+								<span class="slider-card__slides">
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/slide_card1.webp" alt="alt">
+									</span>
+									<span class="slider-card__slide">
+										<img src="img/category1.webp" alt="alt">
+									</span>
+								</span>
+								<span class="slider-card__items"></span>
+								<div class="slider-card__dots"></div>
+							</a>
+						</div>
+						<a href="#" class="item-catalog__title">Браслет с цветной шпинелью</a>
+						<div class="item-catalog__price">23 800 руб.</div>
+					</div>
+				</div>
+				<div class="catalog__more">
+					<a href="#" class="btn btn--simple">Показать еще</a>
+				</div>
+				<div class="catalog__text">
+					<p>Наши украшения созданы для того, чтобы их носили каждый день и чтобы ими восхищались многие поколения. Наша уникальная эстетика сочетает в себе элементы старины и современности, создавая непринужденно шикарные современные украшения, которые становятся частью вашего повседневного гардероба. Наши кольца, ожерелья, браслеты и серьги можно комбинировать между собой, чтобы создать совершенно уникальную коллекцию</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="subscription subscription--page">
+			<div class="container">
+				<h2 class="subscription__title">Приглашаем подписаться на рассылку</h2>
+				<div class="subscription__descr">Узнавайте первыми о новых поступлениях и скидках</div>
+				<div class="subscription__form">
+					<form>
+						<div class="item-form">
+							<input type="text" placeholder="Ваше имя" required>
+						</div>
+						<div class="item-form">
+							<input type="email" placeholder="Эл.почта" required>
+						</div>
+						<button type="submit" class="btn">
+							Подписаться
+							<svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M2.66675 7.99984L13.3334 7.99984M10.0001 4.6665C10.0001 6.6665 13.3334 7.99984 13.3334 7.99984C13.3334 7.99984 10.0001 9.33317 10.0001 11.3332" stroke-linecap="round" stroke-linejoin="round" stroke="white" /></svg>
+						</button>
+						<div class="agree-form">Нажимая на кнопку «Подписаться» я соглашаюсь <br>на обработку персональных данных</div>
+					</form>
+				</div>
+			</div>
+		</section>
+
+		<footer class="footer">
+			<div class="container">
+				<div class="footer__wrapper">
+					<div class="footer__links">
+						<a href="#">Рекомендации по уходу</a>
+						<a href="#">Доставка и оплата</a>
+						<a href="#">Обмен и Возвравт</a>
+					</div>
+					<div class="footer__links">
+						<a href="#">Публичная оферта</a>
+						<a href="#">Оферта на индивидуальный заказ</a>
+						<a href="#">Обработка персональных данных и политика конфиденциальности</a>
+					</div>
+					<div class="footer__info">
+						<div class="socials-main">
+							<a href="#" target="_blank"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">  <path d="M9.36035 0C13.4341 1.03829e-09 15.4679 0.000168979 16.7399 1.26013C17.9998 2.5381 18 4.57188 18 8.63965V9.36035C18 13.4341 17.9998 15.4679 16.7399 16.7399C15.4619 17.9998 13.4281 18 9.36035 18H8.63965C4.56588 18 2.5321 17.9998 1.26013 16.7399C0.000169247 15.4619 1.04136e-09 13.4281 0 9.36035V8.63965C1.04385e-09 4.56588 0.000168711 2.5321 1.26013 1.26013C2.5381 0.000169113 4.57188 1.04694e-09 8.63965 0H9.36035ZM12.6661 5.47229C12.2461 6.96013 10.9982 8.3103 9.81628 8.4364V5.47778H7.8783V10.6622C6.6783 10.3622 5.16585 8.90978 5.09985 5.47778H3.03662C3.13262 10.1576 5.47192 12.9659 9.57568 12.9661H9.81628V10.2898C11.3222 10.4399 12.4617 11.5442 12.9177 12.9661H15.048C14.8295 12.158 14.4425 11.4052 13.912 10.7578C13.3814 10.1104 12.719 9.58281 11.9696 9.20984C12.6411 8.80092 13.2214 8.25778 13.6736 7.61462C14.1256 6.97161 14.44 6.24235 14.5975 5.47229H12.6661Z" fill-rule="evenodd" clip-rule="evenodd" fill="#5C5657" /></svg></a>
+							<a href="#" target="_blank"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.23741 7.96334C6.06923 5.85819 9.29121 4.47034 10.9033 3.7998C15.5063 1.88528 16.4627 1.55271 17.0861 1.54161C17.2232 1.53931 17.5298 1.57329 17.7284 1.73443C17.8961 1.87049 17.9422 2.05429 17.9643 2.18329C17.9864 2.31229 18.0139 2.60616 17.992 2.83578C17.7426 5.45661 16.6633 11.8167 16.1142 14.7521C15.8818 15.9941 15.4244 16.4106 14.9815 16.4513C14.0189 16.5399 13.288 15.8152 12.3558 15.2041C10.897 14.2479 10.0729 13.6526 8.65691 12.7195C7.02048 11.6411 8.08131 11.0484 9.0139 10.0798C9.25797 9.8263 13.4988 5.9689 13.5809 5.61897C13.5912 5.57521 13.6007 5.41207 13.5038 5.32593C13.4069 5.23979 13.2639 5.26925 13.1606 5.29268C13.0143 5.32588 10.6839 6.86621 6.16938 9.91364C5.5079 10.3679 4.90875 10.5892 4.37193 10.5776C3.78013 10.5648 2.64175 10.243 1.79548 9.96788C0.757494 9.63047 -0.0674757 9.45208 0.00436067 8.87906C0.0417775 8.58059 0.452793 8.27535 1.23741 7.96334Z" fill="#5C5657" /></svg></a>
+						</div>
+						<div class="copyright">Jersu © 2026 </div>
+					</div>
+				</div>
+			</div>
+		</footer>
+		
+	</div>
+
+
+	<script src="libs/jquery/jquery-3.6.0.min.js"></script>
+	<script src="libs/swiper/swiper-bundle.min.js"></script>
+	<script src="js/common.js?ver=1.2"></script>
+
+</body>
+</html>
