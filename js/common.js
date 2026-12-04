@@ -60,9 +60,9 @@ $(document).ready(function() {
 
     function checkScroll() {
         if ($(window).scrollTop() >= 100) {
-            $hiddenInfo.addClass('active');
+            $hiddenInfo.fadeIn(200);
         } else {
-            $hiddenInfo.removeClass('active'); 
+            $hiddenInfo.fadeOut(200); 
         }
     }
 
